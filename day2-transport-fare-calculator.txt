@@ -1,7 +1,4 @@
-The inputs are: fare_per_person, passengers;
-Expected output is: fare_per_person * passengers;
-
-Validation rules:
-(1), fare_per_person must be a number >= 0.
-(2), passengers must be non negative whole number (an invalid passenger must throw an error);
-(3), output(result) as a consequence of above rules, must not be negative.
+fare_per_person | passengers | computation | result
+1000            | 5          | 1000 * 5    | 5000
+500             | 15         | 500  * 15   | 7500
+2000            | 4          | 2000 * 4    | 8000
