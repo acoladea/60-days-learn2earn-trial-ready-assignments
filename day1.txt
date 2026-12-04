@@ -1,8 +1,17 @@
+/********Process Overview********/
+Start:  Student logs in to student portal
+Finish: Student activates campus access
+Expected result: Student completes check-in and gains active campus access
+
+
+/*******Steps***********/
 log in to the student portal;
 book your check-in slot; 
 download digital pass;
 arrive within your assigned window;
 present identification;
-wait for staffs to confirm enrollment;
+wait for staff to confirm enrollment;
 collect physical access items;
 activate campus access;
+
+
