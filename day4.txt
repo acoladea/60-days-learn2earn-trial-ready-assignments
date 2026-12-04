@@ -1,0 +1,7 @@
+Action              |  Required Input
+Add Learner         |  learner_id, learner_name
+Set study target    |  learner_id, target_minute
+Record session      |  learner_id, minutes_study
+Calculate total     |  learner_id, list_of_minute_study
+Check target status |  total_minutes, target_minutes
+Display report      |  user_name, total_minutes, target_minutes, status
