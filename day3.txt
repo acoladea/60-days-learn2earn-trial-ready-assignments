@@ -1,0 +1,10 @@
+/****Pseudocode********/
+READ minutes and target;
+IF minutes is greater than OR equal to target, DISPLAY 'Target met';
+OTHERWISE, DISPLAY 'Keep practicing'
+
+/*******Test Cases********/
+Minutes | Target | Output
+30      | 60     | 'Keep practicing'
+60      | 50     | 'Target met'
+
