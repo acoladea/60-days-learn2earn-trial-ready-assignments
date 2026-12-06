@@ -1,0 +1,18 @@
+/********Calculate Total Study Minutes In Five Steps And Ignore Negative Number********/
+Step 1: initialize a named variable total_minutes to zero
+Step 2: Loop through each item in the three_day list of study minutes
+Step 3: Check if the current number is a whole number and greater than zero
+Step 4: If condition is true, add the number to total_minutes variable
+Step 5: If condition is false(negative, zero or non-integer), skip it and continue to the next iteration
+
+/********Test Cases****************/
+Normal Case: [30, 14, 10] // Prediction: 54 minutes(30 + 14 + 10). All numbers are positive
+Empty Case: [] // Prediction: 0 minutes. The list is empty and the loop never execute
+Invalid-Input Case: [20, 15, -13] // Prediction: 35 minutes(20 + 15). The negative is skipped and only adding valid positive numbers
+
+
+/********Short Explanation********/
+The algorithm is implementing standard accumulation pattern paired with conditional filter.
+By initializing the total_minutes to zero the algorithm establish a baseline that handle empty list.
+The five steps ensure that every input is evaluated, protecting the final sum from being corrupted by
+negative numbers or invalid input.
