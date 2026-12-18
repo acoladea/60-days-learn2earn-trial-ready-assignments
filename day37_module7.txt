@@ -1,0 +1,11 @@
+# Example of Rule based software: Temperature sensor - it turns on and off at a certain value and never
+adapt on its own
+
+# Example of Generative AI: Drafting email or generating image ai - it takes prompt and generate response 
+based on pattern learned during training
+
+# Example of Machine learning: like Spam filter by learning pattern from millions of examples to 
+recognize and filter junk without the need for hardcoded logic
+
+##### Why AI response needs verification #####
+AI system could make wrong assumptions and give inaccurate response
