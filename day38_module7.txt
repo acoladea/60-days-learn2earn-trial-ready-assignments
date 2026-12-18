@@ -1,0 +1,17 @@
+##### Vague Prompts Examples #####
+example 1: What is dictionary
+example 2: Explain parameter
+example 3: Describe function
+
+##### Improved Prompts ######
+example 1: I know list and struggle to understand dictionary. Could you explain
+dictionary and tell me the difference with list. Ask me questions to test my
+understanding. Show me an example and tell how key indexing is different from positional indexing
+
+example 2: I have difficulties understanding the difference between parameter and argument.
+I know that functions accept argument but kind of struggle with concept of parameter, ask me 
+questions and show me examples until i fully grasp the concepts.
+
+example 3: Coming from OOP the idea of function just don't resonate with me.
+ask me questions, breakdown function show me how it is different from methods and couple it with examples - I 
+notice that functions and methods are relate concepts
