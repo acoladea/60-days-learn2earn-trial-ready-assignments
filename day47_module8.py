@@ -16,7 +16,7 @@ def add_name(name: str) -> None:
 # and ask clarifying questions to aligns on best trade-offs
 
 #### Reviews ######
-#calling add_name(' ') add blanks, white space only to the record
+#calling add_name(' ') add blanks, white-space to the record
 #calling add_name(None) succeeded despite the annotation
 
 
